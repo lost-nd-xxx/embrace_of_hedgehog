@@ -1,0 +1,53 @@
+
+＃
+＃　変数等の初期化。
+＃　上書きしないので、途中追加した変数にも初期値を設定できます。
+＃
+
+＊初期化
+＄喋り間隔	１８０秒
+＄喋り間隔誤差	１０％
+＄会話時サーフェス戻し	有効
+＄デフォルトサーフェス0	0
+＄デフォルトサーフェス1	10
+＄スコープ切り換え時	\w9\n
+＄ユーザ名	十和野
+＄自動挿入ウェイトの倍率	３００％
+＄状態	０
+＄経験	０
+＄トーク回数	０
+
+
+＠SAORI
+calc,ssu.dll,calc
+calc_float,ssu.dll,calc_float
+if,ssu.dll,if
+unless,ssu.dll,unless
+nswitch,ssu.dll,nswitch
+switch,ssu.dll,switch
+substr,ssu.dll,substr
+split,ssu.dll,split
+replace,ssu.dll,replace
+replace_first,ssu.dll,replace_first
+erase,ssu.dll,erase
+erase_first,ssu.dll,erase_first
+count,ssu.dll,count
+compare,ssu.dll,compare
+compare_head,ssu.dll,compare_head
+compare_tail,ssu.dll,compare_tail
+length,ssu.dll,length
+zen2han,ssu.dll,zen2han
+han2zen,ssu.dll,han2zen
+hira2kata,ssu.dll,hira2kata
+kata2hira,ssu.dll,kata2hira
+sprintf,ssu.dll,sprintf
+iflist,ssu.dll,iflist
+is_empty,ssu.dll,is_empty
+is_digit,ssu.dll,is_digit
+is_alpha,ssu.dll,is_alpha
+choice,ssu.dll,choice
+join,ssu.dll,join
+reverse,ssu.dll,reverse
+at,ssu.dll,at
+lsimg,ssu.dll,lsimg
+mkdir,ssu.dll,mkdir

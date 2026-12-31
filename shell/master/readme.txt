@@ -1,0 +1,1 @@
+白兎一哉さま(TWO-GY　幻想遊戯団跡地 ／ http://melonsoda.sakura.ne.jp/indexx.htm )の「夏基と冬霞」「ヴィルとメラウ」を改変の上使用させていただいております。

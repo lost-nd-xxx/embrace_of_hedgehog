@@ -1,0 +1,8 @@
+charset,Shift_JIS
+type,shell
+name,‘ŠŒİ•Ç“ú‹L
+craftman,”’“eˆêÆ
+craftmanurl,http://melonsoda.sakura.ne.jp/indexx.htm
+menu.background.bitmap.filename,menu_background.png
+menu.foreground.bitmap.filename,menu_foreground.png
+menu.sidebar.bitmap.filename,sidebar0.png

@@ -1,0 +1,177 @@
+
+＠b1
+（バイト値、１）
+
+＊OnFirstBoot
+：（初期化）\0こんちわーす。
+：や。
+：逾夜さん、元気してる？
+：久馬さんのご想像にお任せします。
+：（２００）元気そうだね。
+
+
+＊OnBoot
+（初期化）
+＞経験１EV	（経験）==1
+＞トークしない	（状態）==1
+（起動）
+
+＊初期化
+＄マーカータグ	（if,（Sender）==SSP||（Sender）==embryo,\![*],▽）
+＄文「＊」の重複回避	有効、起動中
+＄r_talk	
+
+＊起動
+：Boot
+
+＊OnClose
+＄r_talk	
+＞経験１EV準備	（経験）==1
+＞トークしない	（状態）==1
+：Close
+
+＊OnGhostChanged
+（初期化）
+＞経験１EV	（経験）==1
+＞トークしない	（状態）==1
+＞（Ｒ０）から変更
+＞OnBoot
+
+＊OnGhostChanging
+＄r_talk	
+＞経験１EV準備	（経験）==1
+＞トークしない	（状態）==1
+＞（Ｒ０）へ変更
+＞OnClose
+
+＊OnVanished
+（初期化）
+＞経験１EV	（経験）==1
+＞トークしない	（状態）==1
+：Vanished
+
+＊OnVanishSelecting
+：VanishSelecting
+
+＊OnVanishSelected
+：VanishSelected\w9\w9
+
+＊OnVanishCancel
+：VanishCancel
+
+＊OnVanishButtonHold
+：VanishButtonHold
+
+＊OnGhostCalled
+＞OnBoot
+
+＊OnShellChanging
+：ShellChanging...
+
+＊OnShellChanged
+＞新規インスコ時しぇるちぇんじど	（変数「新規シェル」の存在）＝＝１
+：ShellChanged
+
+＊新規インスコ時しぇるちぇんじど
+＄新規シェル	
+：ShellInstallComplete
+
+＃最小化
+
+＊OnWindowStateRestore
+：WindowStateRestore
+
+＃インストール
+＃（Ｒ０）＝識別子または失敗理由またはaccept先
+＃（Ｒ１）名前　（Ｒ２）バルーンつきゴーストのバルーン名
+＃識別子＝shell/ghost/balloon/plugin/headline/supplement/ghost with balloon/shell with balloon
+＃
+
+＊OnInstallBegin
+：InstallBegin
+
+＊OnInstallComplete
+＞ゴーストインスコ	（Ｒ０）＝＝ghost
+＞ゴーストインスコ	（Ｒ０）＝＝ghost with balloon
+＞シェルインスコ	（Ｒ０）＝＝shell
+＞シェルインスコ	（Ｒ０）＝＝shell with balloon
+＞バルーンインスコ	（Ｒ０）＝＝balloon
+＞サプリインスコ	（Ｒ０）＝＝supplement
+：InstallComplete
+
+＊ゴーストインスコ
+＄新規ゴースト【タブ】（Ｒ１）
+：\_qghost「（call（b1）KillDangerousTag（b1）（新規ゴースト））\f[italic,default]\_q」\n[half]
+InstallComplete
+
+☆\q[call,新規ゴ呼び出す]
+☆\q[change,新規ゴ切り替え]
+☆\q[close,新規ゴ呼び出さない]
+
+＊新規ゴ呼び出す
+＞新規ゴ呼び出します（Sender）
+\![call,ghost,（新規ゴースト）]
+＊新規ゴ呼び出しますSSP
+\![call,ghost,lastinstalled]
+
+＊新規ゴ切り替え
+＞新規ゴ切り替えます（Sender）
+\![change,ghost,（新規ゴースト）]
+＊新規ゴ切り替えますSSP
+\![change,ghost,lastinstalled]
+
+＊新規ゴ呼び出さない
+
+＊シェルインスコ
+＄新規シェル【タブ】（Ｒ１）
+（シェルインスコチェンジ）
+＠シェルインスコチェンジ	（Sender）==SSP
+\![change,shell,lastinstalled]
+＠シェルインスコチェンジ	（Sender）!=SSP
+\![change,shell,（新規シェル）]
+
+＊バルーンインスコ
+＄新規バルーン【タブ】（Ｒ１）
+（バルーンインスコチェンジ）
+＠バルーンインスコチェンジ	（Sender）==SSP
+\![change,balloon,lastinstalled]
+＠バルーンインスコチェンジ	（Sender）!=SSP
+\![change,balloon,（新規バルーン）]
+
+＊OnBalloonChange
+＞バルーンインスコひとこと	（変数「新規バルーン」の存在）＝＝１
+：BalloonChange
+
+＊バルーンインスコひとこと
+＄新規バルーン	
+：BalloonInstallComplete
+
+＊サプリインスコ
+：SupplementInstallComplete
+
+＊OnInstallFailure
+：InstallFailure
+
+＊OnInstallRefuse
+：for （call（b1）KillDangerousTag（b1）（Ｒ０））
+
+＃開発関係
+
+＊OnUpdatedataCreating
+：UpdatedataCreating...
+
+＊OnUpdatedataCreated
+：UpdatedataCreated
+
+＊OnNarCreating
+：NarCreating...
+
+＊OnNarCreated
+：NarCreated
+
+＃他
+
+＊OnKeyPress
+＞（Ｒ０）が押された
+
+

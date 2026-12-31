@@ -1,0 +1,30 @@
+
+＠menu.background.bitmap.filename
+menu_background.png
+
+＠menu.foreground.bitmap.filename
+menu_foreground.png
+
+＠menu.sidebar.bitmap.filename	（状態）==0
+（choice,sidebar0,sidebar1,sidebar2,sidebar3）.png
+
+＠menu.sidebar.bitmap.filename	（状態）==1
+（choice,sidebar0,sidebar4）.png
+
+＠username
+（ユーザ名）
+
+＠sakura.recommendbuttoncaption
+配布元
+
+＊sakura.recommendsites
+ロスト・エンド・クレイドル
+http://lnx.flop.jp/
+
+＊sakura.recommendsites
+作者へ連絡φ（メールフォーム）
+https://ssl.form-mailer.jp/fms/54bc94fb123188
+
+＊sakura.recommendsites
+返信ページ
+http://lost-nd-xxx.hateblo.jp/category/%E3%81%8A%E3%81%B8%E3%82%93%E3%81%98

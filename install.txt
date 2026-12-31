@@ -1,0 +1,6 @@
+charset,Shift_JIS
+type,ghost
+name,embrace of hedgehog
+directory,embrace_of_hedgehog
+balloon.directory,for_hedgehog
+refresh,0
