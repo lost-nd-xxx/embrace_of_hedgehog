@@ -1,13 +1,14 @@
-charset,Shift_JIS
+charset,UTF-8
+readme.charset,UTF-8
 
 craftman,lost_nd_xxx
-craftmanw,‚ë‚·‚¦‚ñ
+craftmanw,ã‚ã™ãˆã‚“
 craftmanurl,https://lnx.flop.jp/
 
 name,embrace of hedgehog
 type,ghost
 
-sakura.name,‹v”n
-kero.name,ç¥–é
+sakura.name,ä¹…é¦¬
+kero.name,é€¾å¤œ
 
 shiori,satori.dll

@@ -1,7 +1,8 @@
-charset,Shift_JIS
+charset,UTF-8
+readme.charset,UTF-8
 type,shell
-name,‘ŠŒİ•Ç“ú‹L
-craftman,”’“eˆêÆ
+name,ç›¸äº’å£æ—¥è¨˜
+craftman,ç™½å…ä¸€å“‰
 craftmanurl,http://melonsoda.sakura.ne.jp/indexx.htm
 menu.background.bitmap.filename,menu_background.png
 menu.foreground.bitmap.filename,menu_foreground.png

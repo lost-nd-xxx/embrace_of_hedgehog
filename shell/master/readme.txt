@@ -1,1 +1,1 @@
-���e��Ƃ���(TWO-GY�@���z�V�Y�c�Ւn �^ http://melonsoda.sakura.ne.jp/indexx.htm )�́u�Ċ�Ɠ~���v�u���B���ƃ����E�v�����ς̏�g�p�����Ă��������Ă���܂��B
+白兎一哉さま(TWO-GY　幻想遊戯団跡地 ／ http://melonsoda.sakura.ne.jp/indexx.htm )の「夏基と冬霞」「ヴィルとメラウ」を改変の上使用させていただいております。

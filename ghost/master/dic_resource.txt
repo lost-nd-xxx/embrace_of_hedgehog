@@ -1,30 +1,30 @@
 
-—menu.background.bitmap.filename
+ï¼ menu.background.bitmap.filename
 menu_background.png
 
-—menu.foreground.bitmap.filename
+ï¼ menu.foreground.bitmap.filename
 menu_foreground.png
 
-—menu.sidebar.bitmap.filename	ió‘Ôj==0
-ichoice,sidebar0,sidebar1,sidebar2,sidebar3j.png
+ï¼ menu.sidebar.bitmap.filename	ï¼ˆçŠ¶æ…‹ï¼‰==0
+ï¼ˆchoice,sidebar0,sidebar1,sidebar2,sidebar3ï¼‰.png
 
-—menu.sidebar.bitmap.filename	ió‘Ôj==1
-ichoice,sidebar0,sidebar4j.png
+ï¼ menu.sidebar.bitmap.filename	ï¼ˆçŠ¶æ…‹ï¼‰==1
+ï¼ˆchoice,sidebar0,sidebar4ï¼‰.png
 
-—username
-iƒ†[ƒU–¼j
+ï¼ username
+ï¼ˆãƒ¦ãƒ¼ã‚¶åï¼‰
 
-—sakura.recommendbuttoncaption
-”z•zŒ³
+ï¼ sakura.recommendbuttoncaption
+é…å¸ƒå…ƒ
 
-–sakura.recommendsites
-ƒƒXƒgEƒGƒ“ƒhEƒNƒŒƒCƒhƒ‹
+ï¼Šsakura.recommendsites
+ãƒ­ã‚¹ãƒˆãƒ»ã‚¨ãƒ³ãƒ‰ãƒ»ã‚¯ãƒ¬ã‚¤ãƒ‰ãƒ«
 http://lnx.flop.jp/
 
-–sakura.recommendsites
-ìÒ‚Ö˜A—ƒÓiƒ[ƒ‹ƒtƒH[ƒ€j
+ï¼Šsakura.recommendsites
+ä½œè€…ã¸é€£çµ¡Ï†ï¼ˆãƒ¡ãƒ¼ãƒ«ãƒ•ã‚©ãƒ¼ãƒ ï¼‰
 https://ssl.form-mailer.jp/fms/54bc94fb123188
 
-–sakura.recommendsites
-•ÔMƒy[ƒW
+ï¼Šsakura.recommendsites
+è¿”ä¿¡ãƒšãƒ¼ã‚¸
 http://lost-nd-xxx.hateblo.jp/category/%E3%81%8A%E3%81%B8%E3%82%93%E3%81%98

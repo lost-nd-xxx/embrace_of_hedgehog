@@ -1,177 +1,177 @@
 
-—b1
-iƒoƒCƒg’lA‚Pj
+ï¼ b1
+ï¼ˆãƒã‚¤ãƒˆå€¤ã€ï¼‘ï¼‰
 
-–OnFirstBoot
-Fi‰Šú‰»j\0‚±‚ñ‚¿‚í[‚·B
-F‚âB
-Fç¥–é‚³‚ñAŒ³‹C‚µ‚Ä‚éH
-F‹v”n‚³‚ñ‚Ì‚²‘z‘œ‚É‚¨”C‚¹‚µ‚Ü‚·B
-Fi‚Q‚O‚OjŒ³‹C‚»‚¤‚¾‚ËB
+ï¼ŠOnFirstBoot
+ï¼šï¼ˆåˆæœŸåŒ–ï¼‰\0ã“ã‚“ã¡ã‚ãƒ¼ã™ã€‚
+ï¼šã‚„ã€‚
+ï¼šé€¾å¤œã•ã‚“ã€å…ƒæ°—ã—ã¦ã‚‹ï¼Ÿ
+ï¼šä¹…é¦¬ã•ã‚“ã®ã”æƒ³åƒã«ãŠä»»ã›ã—ã¾ã™ã€‚
+ï¼šï¼ˆï¼’ï¼ï¼ï¼‰å…ƒæ°—ãã†ã ã­ã€‚
 
 
-–OnBoot
-i‰Šú‰»j
-„ŒoŒ±‚PEV	iŒoŒ±j==1
-„ƒg[ƒN‚µ‚È‚¢	ió‘Ôj==1
-i‹N“®j
+ï¼ŠOnBoot
+ï¼ˆåˆæœŸåŒ–ï¼‰
+ï¼žçµŒé¨“ï¼‘EV	ï¼ˆçµŒé¨“ï¼‰==1
+ï¼žãƒˆãƒ¼ã‚¯ã—ãªã„	ï¼ˆçŠ¶æ…‹ï¼‰==1
+ï¼ˆèµ·å‹•ï¼‰
 
-–‰Šú‰»
-ƒ}[ƒJ[ƒ^ƒO	iif,iSenderj==SSP||iSenderj==embryo,\![*],¤j
-•¶u–v‚Ìd•¡‰ñ”ð	—LŒøA‹N“®’†
-r_talk	
+ï¼ŠåˆæœŸåŒ–
+ï¼„ãƒžãƒ¼ã‚«ãƒ¼ã‚¿ã‚°	ï¼ˆif,ï¼ˆSenderï¼‰==SSP||ï¼ˆSenderï¼‰==embryo,\![*],â–½ï¼‰
+ï¼„æ–‡ã€Œï¼Šã€ã®é‡è¤‡å›žé¿	æœ‰åŠ¹ã€èµ·å‹•ä¸­
+ï¼„r_talk	
 
-–‹N“®
-FBoot
+ï¼Šèµ·å‹•
+ï¼šBoot
 
-–OnClose
-r_talk	
-„ŒoŒ±‚PEV€”õ	iŒoŒ±j==1
-„ƒg[ƒN‚µ‚È‚¢	ió‘Ôj==1
-FClose
+ï¼ŠOnClose
+ï¼„r_talk	
+ï¼žçµŒé¨“ï¼‘EVæº–å‚™	ï¼ˆçµŒé¨“ï¼‰==1
+ï¼žãƒˆãƒ¼ã‚¯ã—ãªã„	ï¼ˆçŠ¶æ…‹ï¼‰==1
+ï¼šClose
 
-–OnGhostChanged
-i‰Šú‰»j
-„ŒoŒ±‚PEV	iŒoŒ±j==1
-„ƒg[ƒN‚µ‚È‚¢	ió‘Ôj==1
-„i‚q‚Oj‚©‚ç•ÏX
-„OnBoot
+ï¼ŠOnGhostChanged
+ï¼ˆåˆæœŸåŒ–ï¼‰
+ï¼žçµŒé¨“ï¼‘EV	ï¼ˆçµŒé¨“ï¼‰==1
+ï¼žãƒˆãƒ¼ã‚¯ã—ãªã„	ï¼ˆçŠ¶æ…‹ï¼‰==1
+ï¼žï¼ˆï¼²ï¼ï¼‰ã‹ã‚‰å¤‰æ›´
+ï¼žOnBoot
 
-–OnGhostChanging
-r_talk	
-„ŒoŒ±‚PEV€”õ	iŒoŒ±j==1
-„ƒg[ƒN‚µ‚È‚¢	ió‘Ôj==1
-„i‚q‚Oj‚Ö•ÏX
-„OnClose
+ï¼ŠOnGhostChanging
+ï¼„r_talk	
+ï¼žçµŒé¨“ï¼‘EVæº–å‚™	ï¼ˆçµŒé¨“ï¼‰==1
+ï¼žãƒˆãƒ¼ã‚¯ã—ãªã„	ï¼ˆçŠ¶æ…‹ï¼‰==1
+ï¼žï¼ˆï¼²ï¼ï¼‰ã¸å¤‰æ›´
+ï¼žOnClose
 
-–OnVanished
-i‰Šú‰»j
-„ŒoŒ±‚PEV	iŒoŒ±j==1
-„ƒg[ƒN‚µ‚È‚¢	ió‘Ôj==1
-FVanished
+ï¼ŠOnVanished
+ï¼ˆåˆæœŸåŒ–ï¼‰
+ï¼žçµŒé¨“ï¼‘EV	ï¼ˆçµŒé¨“ï¼‰==1
+ï¼žãƒˆãƒ¼ã‚¯ã—ãªã„	ï¼ˆçŠ¶æ…‹ï¼‰==1
+ï¼šVanished
 
-–OnVanishSelecting
-FVanishSelecting
+ï¼ŠOnVanishSelecting
+ï¼šVanishSelecting
 
-–OnVanishSelected
-FVanishSelected\w9\w9
+ï¼ŠOnVanishSelected
+ï¼šVanishSelected\w9\w9
 
-–OnVanishCancel
-FVanishCancel
+ï¼ŠOnVanishCancel
+ï¼šVanishCancel
 
-–OnVanishButtonHold
-FVanishButtonHold
+ï¼ŠOnVanishButtonHold
+ï¼šVanishButtonHold
 
-–OnGhostCalled
-„OnBoot
+ï¼ŠOnGhostCalled
+ï¼žOnBoot
 
-–OnShellChanging
-FShellChanging...
+ï¼ŠOnShellChanging
+ï¼šShellChanging...
 
-–OnShellChanged
-„V‹KƒCƒ“ƒXƒRŽž‚µ‚¥‚é‚¿‚¥‚ñ‚¶‚Ç	i•Ï”uV‹KƒVƒFƒ‹v‚Ì‘¶Ýj‚P
-FShellChanged
+ï¼ŠOnShellChanged
+ï¼žæ–°è¦ã‚¤ãƒ³ã‚¹ã‚³æ™‚ã—ã‡ã‚‹ã¡ã‡ã‚“ã˜ã©	ï¼ˆå¤‰æ•°ã€Œæ–°è¦ã‚·ã‚§ãƒ«ã€ã®å­˜åœ¨ï¼‰ï¼ï¼ï¼‘
+ï¼šShellChanged
 
-–V‹KƒCƒ“ƒXƒRŽž‚µ‚¥‚é‚¿‚¥‚ñ‚¶‚Ç
-V‹KƒVƒFƒ‹	
-FShellInstallComplete
+ï¼Šæ–°è¦ã‚¤ãƒ³ã‚¹ã‚³æ™‚ã—ã‡ã‚‹ã¡ã‡ã‚“ã˜ã©
+ï¼„æ–°è¦ã‚·ã‚§ãƒ«	
+ï¼šShellInstallComplete
 
-”Å¬‰»
+ï¼ƒæœ€å°åŒ–
 
-–OnWindowStateRestore
-FWindowStateRestore
+ï¼ŠOnWindowStateRestore
+ï¼šWindowStateRestore
 
-”ƒCƒ“ƒXƒg[ƒ‹
-”i‚q‚OjŽ¯•ÊŽq‚Ü‚½‚ÍŽ¸”s——R‚Ü‚½‚Íacceptæ
-”i‚q‚Pj–¼‘O@i‚q‚Qjƒoƒ‹[ƒ“‚Â‚«ƒS[ƒXƒg‚Ìƒoƒ‹[ƒ“–¼
-”Ž¯•ÊŽqshell/ghost/balloon/plugin/headline/supplement/ghost with balloon/shell with balloon
-”
+ï¼ƒã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«
+ï¼ƒï¼ˆï¼²ï¼ï¼‰ï¼è­˜åˆ¥å­ã¾ãŸã¯å¤±æ•—ç†ç”±ã¾ãŸã¯acceptå…ˆ
+ï¼ƒï¼ˆï¼²ï¼‘ï¼‰åå‰ã€€ï¼ˆï¼²ï¼’ï¼‰ãƒãƒ«ãƒ¼ãƒ³ã¤ãã‚´ãƒ¼ã‚¹ãƒˆã®ãƒãƒ«ãƒ¼ãƒ³å
+ï¼ƒè­˜åˆ¥å­ï¼shell/ghost/balloon/plugin/headline/supplement/ghost with balloon/shell with balloon
+ï¼ƒ
 
-–OnInstallBegin
-FInstallBegin
+ï¼ŠOnInstallBegin
+ï¼šInstallBegin
 
-–OnInstallComplete
-„ƒS[ƒXƒgƒCƒ“ƒXƒR	i‚q‚Ojghost
-„ƒS[ƒXƒgƒCƒ“ƒXƒR	i‚q‚Ojghost with balloon
-„ƒVƒFƒ‹ƒCƒ“ƒXƒR	i‚q‚Ojshell
-„ƒVƒFƒ‹ƒCƒ“ƒXƒR	i‚q‚Ojshell with balloon
-„ƒoƒ‹[ƒ“ƒCƒ“ƒXƒR	i‚q‚Ojballoon
-„ƒTƒvƒŠƒCƒ“ƒXƒR	i‚q‚Ojsupplement
-FInstallComplete
+ï¼ŠOnInstallComplete
+ï¼žã‚´ãƒ¼ã‚¹ãƒˆã‚¤ãƒ³ã‚¹ã‚³	ï¼ˆï¼²ï¼ï¼‰ï¼ï¼ghost
+ï¼žã‚´ãƒ¼ã‚¹ãƒˆã‚¤ãƒ³ã‚¹ã‚³	ï¼ˆï¼²ï¼ï¼‰ï¼ï¼ghost with balloon
+ï¼žã‚·ã‚§ãƒ«ã‚¤ãƒ³ã‚¹ã‚³	ï¼ˆï¼²ï¼ï¼‰ï¼ï¼shell
+ï¼žã‚·ã‚§ãƒ«ã‚¤ãƒ³ã‚¹ã‚³	ï¼ˆï¼²ï¼ï¼‰ï¼ï¼shell with balloon
+ï¼žãƒãƒ«ãƒ¼ãƒ³ã‚¤ãƒ³ã‚¹ã‚³	ï¼ˆï¼²ï¼ï¼‰ï¼ï¼balloon
+ï¼žã‚µãƒ—ãƒªã‚¤ãƒ³ã‚¹ã‚³	ï¼ˆï¼²ï¼ï¼‰ï¼ï¼supplement
+ï¼šInstallComplete
 
-–ƒS[ƒXƒgƒCƒ“ƒXƒR
-V‹KƒS[ƒXƒgyƒ^ƒuzi‚q‚Pj
-F\_qghostuicallib1jKillDangerousTagib1jiV‹KƒS[ƒXƒgjj\f[italic,default]\_qv\n[half]
+ï¼Šã‚´ãƒ¼ã‚¹ãƒˆã‚¤ãƒ³ã‚¹ã‚³
+ï¼„æ–°è¦ã‚´ãƒ¼ã‚¹ãƒˆã€ã‚¿ãƒ–ã€‘ï¼ˆï¼²ï¼‘ï¼‰
+ï¼š\_qghostã€Œï¼ˆcallï¼ˆb1ï¼‰KillDangerousTagï¼ˆb1ï¼‰ï¼ˆæ–°è¦ã‚´ãƒ¼ã‚¹ãƒˆï¼‰ï¼‰\f[italic,default]\_qã€\n[half]
 InstallComplete
 
-™\q[call,V‹KƒSŒÄ‚Ño‚·]
-™\q[change,V‹KƒSØ‚è‘Ö‚¦]
-™\q[close,V‹KƒSŒÄ‚Ño‚³‚È‚¢]
+â˜†\q[call,æ–°è¦ã‚´å‘¼ã³å‡ºã™]
+â˜†\q[change,æ–°è¦ã‚´åˆ‡ã‚Šæ›¿ãˆ]
+â˜†\q[close,æ–°è¦ã‚´å‘¼ã³å‡ºã•ãªã„]
 
-–V‹KƒSŒÄ‚Ño‚·
-„V‹KƒSŒÄ‚Ño‚µ‚Ü‚·iSenderj
-\![call,ghost,iV‹KƒS[ƒXƒgj]
-–V‹KƒSŒÄ‚Ño‚µ‚Ü‚·SSP
+ï¼Šæ–°è¦ã‚´å‘¼ã³å‡ºã™
+ï¼žæ–°è¦ã‚´å‘¼ã³å‡ºã—ã¾ã™ï¼ˆSenderï¼‰
+\![call,ghost,ï¼ˆæ–°è¦ã‚´ãƒ¼ã‚¹ãƒˆï¼‰]
+ï¼Šæ–°è¦ã‚´å‘¼ã³å‡ºã—ã¾ã™SSP
 \![call,ghost,lastinstalled]
 
-–V‹KƒSØ‚è‘Ö‚¦
-„V‹KƒSØ‚è‘Ö‚¦‚Ü‚·iSenderj
-\![change,ghost,iV‹KƒS[ƒXƒgj]
-–V‹KƒSØ‚è‘Ö‚¦‚Ü‚·SSP
+ï¼Šæ–°è¦ã‚´åˆ‡ã‚Šæ›¿ãˆ
+ï¼žæ–°è¦ã‚´åˆ‡ã‚Šæ›¿ãˆã¾ã™ï¼ˆSenderï¼‰
+\![change,ghost,ï¼ˆæ–°è¦ã‚´ãƒ¼ã‚¹ãƒˆï¼‰]
+ï¼Šæ–°è¦ã‚´åˆ‡ã‚Šæ›¿ãˆã¾ã™SSP
 \![change,ghost,lastinstalled]
 
-–V‹KƒSŒÄ‚Ño‚³‚È‚¢
+ï¼Šæ–°è¦ã‚´å‘¼ã³å‡ºã•ãªã„
 
-–ƒVƒFƒ‹ƒCƒ“ƒXƒR
-V‹KƒVƒFƒ‹yƒ^ƒuzi‚q‚Pj
-iƒVƒFƒ‹ƒCƒ“ƒXƒRƒ`ƒFƒ“ƒWj
-—ƒVƒFƒ‹ƒCƒ“ƒXƒRƒ`ƒFƒ“ƒW	iSenderj==SSP
+ï¼Šã‚·ã‚§ãƒ«ã‚¤ãƒ³ã‚¹ã‚³
+ï¼„æ–°è¦ã‚·ã‚§ãƒ«ã€ã‚¿ãƒ–ã€‘ï¼ˆï¼²ï¼‘ï¼‰
+ï¼ˆã‚·ã‚§ãƒ«ã‚¤ãƒ³ã‚¹ã‚³ãƒã‚§ãƒ³ã‚¸ï¼‰
+ï¼ ã‚·ã‚§ãƒ«ã‚¤ãƒ³ã‚¹ã‚³ãƒã‚§ãƒ³ã‚¸	ï¼ˆSenderï¼‰==SSP
 \![change,shell,lastinstalled]
-—ƒVƒFƒ‹ƒCƒ“ƒXƒRƒ`ƒFƒ“ƒW	iSenderj!=SSP
-\![change,shell,iV‹KƒVƒFƒ‹j]
+ï¼ ã‚·ã‚§ãƒ«ã‚¤ãƒ³ã‚¹ã‚³ãƒã‚§ãƒ³ã‚¸	ï¼ˆSenderï¼‰!=SSP
+\![change,shell,ï¼ˆæ–°è¦ã‚·ã‚§ãƒ«ï¼‰]
 
-–ƒoƒ‹[ƒ“ƒCƒ“ƒXƒR
-V‹Kƒoƒ‹[ƒ“yƒ^ƒuzi‚q‚Pj
-iƒoƒ‹[ƒ“ƒCƒ“ƒXƒRƒ`ƒFƒ“ƒWj
-—ƒoƒ‹[ƒ“ƒCƒ“ƒXƒRƒ`ƒFƒ“ƒW	iSenderj==SSP
+ï¼Šãƒãƒ«ãƒ¼ãƒ³ã‚¤ãƒ³ã‚¹ã‚³
+ï¼„æ–°è¦ãƒãƒ«ãƒ¼ãƒ³ã€ã‚¿ãƒ–ã€‘ï¼ˆï¼²ï¼‘ï¼‰
+ï¼ˆãƒãƒ«ãƒ¼ãƒ³ã‚¤ãƒ³ã‚¹ã‚³ãƒã‚§ãƒ³ã‚¸ï¼‰
+ï¼ ãƒãƒ«ãƒ¼ãƒ³ã‚¤ãƒ³ã‚¹ã‚³ãƒã‚§ãƒ³ã‚¸	ï¼ˆSenderï¼‰==SSP
 \![change,balloon,lastinstalled]
-—ƒoƒ‹[ƒ“ƒCƒ“ƒXƒRƒ`ƒFƒ“ƒW	iSenderj!=SSP
-\![change,balloon,iV‹Kƒoƒ‹[ƒ“j]
+ï¼ ãƒãƒ«ãƒ¼ãƒ³ã‚¤ãƒ³ã‚¹ã‚³ãƒã‚§ãƒ³ã‚¸	ï¼ˆSenderï¼‰!=SSP
+\![change,balloon,ï¼ˆæ–°è¦ãƒãƒ«ãƒ¼ãƒ³ï¼‰]
 
-–OnBalloonChange
-„ƒoƒ‹[ƒ“ƒCƒ“ƒXƒR‚Ð‚Æ‚±‚Æ	i•Ï”uV‹Kƒoƒ‹[ƒ“v‚Ì‘¶Ýj‚P
-FBalloonChange
+ï¼ŠOnBalloonChange
+ï¼žãƒãƒ«ãƒ¼ãƒ³ã‚¤ãƒ³ã‚¹ã‚³ã²ã¨ã“ã¨	ï¼ˆå¤‰æ•°ã€Œæ–°è¦ãƒãƒ«ãƒ¼ãƒ³ã€ã®å­˜åœ¨ï¼‰ï¼ï¼ï¼‘
+ï¼šBalloonChange
 
-–ƒoƒ‹[ƒ“ƒCƒ“ƒXƒR‚Ð‚Æ‚±‚Æ
-V‹Kƒoƒ‹[ƒ“	
-FBalloonInstallComplete
+ï¼Šãƒãƒ«ãƒ¼ãƒ³ã‚¤ãƒ³ã‚¹ã‚³ã²ã¨ã“ã¨
+ï¼„æ–°è¦ãƒãƒ«ãƒ¼ãƒ³	
+ï¼šBalloonInstallComplete
 
-–ƒTƒvƒŠƒCƒ“ƒXƒR
-FSupplementInstallComplete
+ï¼Šã‚µãƒ—ãƒªã‚¤ãƒ³ã‚¹ã‚³
+ï¼šSupplementInstallComplete
 
-–OnInstallFailure
-FInstallFailure
+ï¼ŠOnInstallFailure
+ï¼šInstallFailure
 
-–OnInstallRefuse
-Ffor icallib1jKillDangerousTagib1ji‚q‚Ojj
+ï¼ŠOnInstallRefuse
+ï¼šfor ï¼ˆcallï¼ˆb1ï¼‰KillDangerousTagï¼ˆb1ï¼‰ï¼ˆï¼²ï¼ï¼‰ï¼‰
 
-”ŠJ”­ŠÖŒW
+ï¼ƒé–‹ç™ºé–¢ä¿‚
 
-–OnUpdatedataCreating
-FUpdatedataCreating...
+ï¼ŠOnUpdatedataCreating
+ï¼šUpdatedataCreating...
 
-–OnUpdatedataCreated
-FUpdatedataCreated
+ï¼ŠOnUpdatedataCreated
+ï¼šUpdatedataCreated
 
-–OnNarCreating
-FNarCreating...
+ï¼ŠOnNarCreating
+ï¼šNarCreating...
 
-–OnNarCreated
-FNarCreated
+ï¼ŠOnNarCreated
+ï¼šNarCreated
 
-”‘¼
+ï¼ƒä»–
 
-–OnKeyPress
-„i‚q‚Oj‚ª‰Ÿ‚³‚ê‚½
+ï¼ŠOnKeyPress
+ï¼žï¼ˆï¼²ï¼ï¼‰ãŒæŠ¼ã•ã‚ŒãŸ
 
 

@@ -1,67 +1,67 @@
-”yKillDangerousTagŠÖ”z
-”ƒŒƒSƒLƒ`‚³‚ñ‚Éì‚Á‚Ä‚¢‚½‚¾‚¢‚½AŠëŒ¯‚Èƒ^ƒO‚ğ‚Â‚Ô‚·‚½‚ß‚ÌŠÖ”B
-”ŒÄ‚Ño‚µ•û‚Íˆês‰º‚ÉB
-”icalliƒoƒCƒg’lA‚PjKillDangerousTagiƒoƒCƒg’lA‚Pj[SakuraScript]j
+ï¼ƒã€KillDangerousTagé–¢æ•°ã€‘
+ï¼ƒãƒ¬ã‚´ã‚­ãƒã•ã‚“ã«ä½œã£ã¦ã„ãŸã ã„ãŸã€å±é™ºãªã‚¿ã‚°ã‚’ã¤ã¶ã™ãŸã‚ã®é–¢æ•°ã€‚
+ï¼ƒå‘¼ã³å‡ºã—æ–¹ã¯ä¸€è¡Œä¸‹ã«ã€‚
+ï¼ƒï¼ˆcallï¼ˆãƒã‚¤ãƒˆå€¤ã€ï¼‘ï¼‰KillDangerousTagï¼ˆãƒã‚¤ãƒˆå€¤ã€ï¼‘ï¼‰[SakuraScript]ï¼‰
 
 
-—KillDangerousTag
-i
+ï¼ KillDangerousTag
+ï¼ˆ
 	set
-	,’PŒêŒQuDangerousTagv‚Ìd•¡‰ñ”ğ
-	,~‡Aƒg[ƒN’†
-ji
+	,å˜èªç¾¤ã€ŒDangerousTagã€ã®é‡è¤‡å›é¿
+	,é™é †ã€ãƒˆãƒ¼ã‚¯ä¸­
+ï¼‰ï¼ˆ
 	set
 	,n
-	,i’PŒêŒQuDangerousTagv‚Ì”j
-ji
+	,ï¼ˆå˜èªç¾¤ã€ŒDangerousTagã€ã®æ•°ï¼‰
+ï¼‰ï¼ˆ
 	set
-	,ˆø”‹æØ‚è’Ç‰Á
-	,iƒoƒCƒg’lA‚Qj
-ji
+	,å¼•æ•°åŒºåˆ‡ã‚Šè¿½åŠ 
+	,ï¼ˆãƒã‚¤ãƒˆå€¤ã€ï¼’ï¼‰
+ï¼‰ï¼ˆ
 	call
-	iƒoƒCƒg’lA‚PjKillDangerousTag2
-	iƒoƒCƒg’lA‚PjiA0j
-ji
+	ï¼ˆãƒã‚¤ãƒˆå€¤ã€ï¼‘ï¼‰KillDangerousTag2
+	ï¼ˆãƒã‚¤ãƒˆå€¤ã€ï¼‘ï¼‰ï¼ˆA0ï¼‰
+ï¼‰ï¼ˆ
 	set
 	,SaveDangerousTag
 	,
-ji
+ï¼‰ï¼ˆ
 	set
 	,n
 	,
-ji
+ï¼‰ï¼ˆ
 	set
-	,ˆø”‹æØ‚èíœ
-	,iƒoƒCƒg’lA‚Qj
-j
+	,å¼•æ•°åŒºåˆ‡ã‚Šå‰Šé™¤
+	,ï¼ˆãƒã‚¤ãƒˆå€¤ã€ï¼’ï¼‰
+ï¼‰
 
-—KillDangerousTag2
-i
+ï¼ KillDangerousTag2
+ï¼ˆ
 	set
 	,n
-	,icalc,inj-1j
-ji
+	,ï¼ˆcalc,ï¼ˆnï¼‰-1ï¼‰
+ï¼‰ï¼ˆ
 	set
-	iƒoƒCƒg’lA‚PjSaveDangerousTag
-	iƒoƒCƒg’lA‚PjiDangerousTagj
-ji
-	i
+	ï¼ˆãƒã‚¤ãƒˆå€¤ã€ï¼‘ï¼‰SaveDangerousTag
+	ï¼ˆãƒã‚¤ãƒˆå€¤ã€ï¼‘ï¼‰ï¼ˆDangerousTagï¼‰
+ï¼‰ï¼ˆ
+	ï¼ˆ
 		unless
-		iƒoƒCƒg’lA‚Pjinj==-1
-		iƒoƒCƒg’lA‚Pj
+		ï¼ˆãƒã‚¤ãƒˆå€¤ã€ï¼‘ï¼‰ï¼ˆnï¼‰==-1
+		ï¼ˆãƒã‚¤ãƒˆå€¤ã€ï¼‘ï¼‰
 			call
-			iƒoƒCƒg’lA‚QjKillDangerousTag2
-			iƒoƒCƒg’lA‚Qji
+			ï¼ˆãƒã‚¤ãƒˆå€¤ã€ï¼’ï¼‰KillDangerousTag2
+			ï¼ˆãƒã‚¤ãƒˆå€¤ã€ï¼’ï¼‰ï¼ˆ
 				replace
-				iƒoƒCƒg’lA‚PjiA0j
-				iƒoƒCƒg’lA‚PjiSaveDangerousTagj
-				iƒoƒCƒg’lA‚Pj\iSaveDangerousTagj
-			j
-		iƒoƒCƒg’lA‚PjA0
-	j
-j
+				ï¼ˆãƒã‚¤ãƒˆå€¤ã€ï¼‘ï¼‰ï¼ˆA0ï¼‰
+				ï¼ˆãƒã‚¤ãƒˆå€¤ã€ï¼‘ï¼‰ï¼ˆSaveDangerousTagï¼‰
+				ï¼ˆãƒã‚¤ãƒˆå€¤ã€ï¼‘ï¼‰\ï¼ˆSaveDangerousTagï¼‰
+			ï¼‰
+		ï¼ˆãƒã‚¤ãƒˆå€¤ã€ï¼‘ï¼‰A0
+	ï¼‰
+ï¼‰
 
-—DangerousTag”	ˆ«ˆÓ‚ ‚éƒ^ƒOƒŠƒXƒg
+ï¼ DangerousTagï¼ƒ	æ‚ªæ„ã‚ã‚‹ã‚¿ã‚°ãƒªã‚¹ãƒˆ
 \![vanishbymyself
 \![raise
 \![open,browser
@@ -69,4 +69,4 @@
 \![execute,http
 \![enter,passive
 \![enter,induction
-”’Ç‰Á‰Â”\‚Å‚·B
+ï¼ƒè¿½åŠ å¯èƒ½ã§ã™ã€‚

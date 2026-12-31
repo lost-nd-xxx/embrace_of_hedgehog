@@ -1,4 +1,5 @@
-charset,Shift_JIS
+charset,UTF-8
+readme.charset,UTF-8
 type,balloon
 id,for_hedgehog
 name,for hedgehog
@@ -14,7 +15,7 @@ origin.y,14
 wordwrappoint.x,-33
 
 font.height,12
-font.name,‚l‚r ƒSƒVƒbƒN
+font.name,ï¼­ï¼³ ã‚´ã‚·ãƒƒã‚¯
 font.color.r,255
 font.color.g,255
 font.color.b,255
@@ -39,7 +40,7 @@ cursor.pen.color.r,90
 cursor.pen.color.g,86
 cursor.pen.color.b,85
 
-number.font.name,‚l‚r ƒSƒVƒbƒN
+number.font.name,ï¼­ï¼³ ã‚´ã‚·ãƒƒã‚¯
 number.font.height,10
 number.font.color.r,255
 number.font.color.g,255
@@ -53,7 +54,7 @@ onlinemarker.y,-23
 sstpmarker.x,18
 sstpmarker.y,-16
 
-sstpmessage.font.name,‚l‚r ƒSƒVƒbƒN
+sstpmessage.font.name,ï¼­ï¼³ ã‚´ã‚·ãƒƒã‚¯
 sstpmessage.x,29
 sstpmessage.y,-17
 sstpmessage.font.height,10
