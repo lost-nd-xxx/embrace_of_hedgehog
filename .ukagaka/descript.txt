@@ -1,0 +1,11 @@
+//meta info
+type,ghost
+name,embrace of hedgehog
+uuid,8aOF5XkTTVFOZ4/dMTdwFg==
+sakura.name,久馬
+kero.name,逾夜
+has_terms,0
+craftman,ろすえん
+craftmanurl,https://lnx.flop.jp/
+languages,Japanese
+tags,original

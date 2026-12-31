@@ -12,3 +12,5 @@ sakura.name,久馬
 kero.name,逾夜
 
 shiori,satori.dll
+metainfo,https://raw.githubusercontent.com/lost-nd-xxx/embrace_of_hedgehog/main/.ukagaka/
+githubrepo,https://github.com/lost-nd-xxx/embrace_of_hedgehog
